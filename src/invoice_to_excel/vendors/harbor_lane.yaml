@@ -1,0 +1,12 @@
+vendor: Harbor Lane Supplies
+match: ["Harbor Lane Supplies"]
+currency: USD
+date_format: "%d %b %Y"
+labels:
+  invoice_number: "INVOICE #"
+  date: "Issued:"
+  subtotal: Subtotal
+  tax: Tax
+  total: Amount due
+table_header: Description Qty Unit price Amount
+columns: [description, quantity, unit_price, amount]

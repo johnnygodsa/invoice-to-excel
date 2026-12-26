@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "invoice-to-excel"
+version = "0.1.0"
+description = "Turn a folder of invoice PDFs into a checked Excel workbook."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "johnnygodsa" }]
+requires-python = ">=3.10"
+dependencies = [
+    "openpyxl>=3.1",
+    "pdfplumber>=0.11",
+    "pydantic>=2.6",
+    "PyYAML>=6",
+]
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40", "httpx>=0.27"]
+dev = ["httpx>=0.27", "pytest>=8", "reportlab>=4", "ruff>=0.6"]
+
+[project.scripts]
+invoice-to-excel = "invoice_to_excel.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/invoice_to_excel"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

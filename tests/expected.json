@@ -1,0 +1,356 @@
+{
+ "NFP-2041.pdf": {
+  "vendor": "Northfield Paper Co.",
+  "number": "NFP-2041",
+  "date": "2026-09-03",
+  "currency": "USD",
+  "subtotal": "2436.90",
+  "tax": "121.85",
+  "total": "2558.75",
+  "lines": [
+   [
+    "Shipping box M",
+    "36",
+    "1.20",
+    "43.20"
+   ],
+   [
+    "Packing tape",
+    "8",
+    "2.40",
+    "19.20"
+   ],
+   [
+    "Printer paper A4",
+    "25",
+    "4.50",
+    "112.50"
+   ],
+   [
+    "Toner cartridge",
+    "39",
+    "58.00",
+    "2262.00"
+   ]
+  ]
+ },
+ "HLS-2048.pdf": {
+  "vendor": "Harbor Lane Supplies",
+  "number": "HLS-2048",
+  "date": "2026-09-10",
+  "currency": "USD",
+  "subtotal": "240.40",
+  "tax": "12.02",
+  "total": "252.42",
+  "lines": [
+   [
+    "Toner cartridge",
+    "4",
+    "58.00",
+    "232.00"
+   ],
+   [
+    "Shipping box M",
+    "7",
+    "1.20",
+    "8.40"
+   ]
+  ]
+ },
+ "QCL-2055.pdf": {
+  "vendor": "Quill & Crate Ltd.",
+  "number": "QCL-2055",
+  "date": "2026-09-17",
+  "currency": "USD",
+  "subtotal": "1702.90",
+  "tax": "85.15",
+  "total": "1788.05",
+  "lines": [
+   [
+    "Packing tape",
+    "5",
+    "2.40",
+    "12.00"
+   ],
+   [
+    "Printer paper A4",
+    "38",
+    "4.50",
+    "171.00"
+   ],
+   [
+    "Shipping box M",
+    "9",
+    "1.20",
+    "10.80"
+   ],
+   [
+    "Toner cartridge",
+    "16",
+    "58.00",
+    "928.00"
+   ],
+   [
+    "Bubble wrap 50m",
+    "39",
+    "14.90",
+    "581.10"
+   ]
+  ]
+ },
+ "NFP-2062.pdf": {
+  "vendor": "Northfield Paper Co.",
+  "number": "NFP-2062",
+  "date": "2026-09-24",
+  "currency": "USD",
+  "subtotal": "1640.50",
+  "tax": "82.03",
+  "total": "1722.53",
+  "lines": [
+   [
+    "Toner cartridge",
+    "27",
+    "58.00",
+    "1566.00"
+   ],
+   [
+    "Bubble wrap 50m",
+    "5",
+    "14.90",
+    "74.50"
+   ]
+  ]
+ },
+ "HLS-2069.pdf": {
+  "vendor": "Harbor Lane Supplies",
+  "number": "HLS-2069",
+  "date": "2026-10-01",
+  "currency": "USD",
+  "subtotal": "1727.20",
+  "tax": "86.36",
+  "total": "1813.56",
+  "lines": [
+   [
+    "Printer paper A4",
+    "20",
+    "4.50",
+    "90.00"
+   ],
+   [
+    "Toner cartridge",
+    "28",
+    "58.00",
+    "1624.00"
+   ],
+   [
+    "Shipping box M",
+    "11",
+    "1.20",
+    "13.20"
+   ]
+  ]
+ },
+ "QCL-2076.pdf": {
+  "vendor": "Quill & Crate Ltd.",
+  "number": "QCL-2076",
+  "date": "2026-10-08",
+  "currency": "USD",
+  "subtotal": "2233.75",
+  "tax": "111.69",
+  "total": "2345.44",
+  "lines": [
+   [
+    "Toner cartridge",
+    "37",
+    "58.00",
+    "2146.00"
+   ],
+   [
+    "Label roll",
+    "13",
+    "6.75",
+    "87.75"
+   ]
+  ]
+ },
+ "NFP-2083.pdf": {
+  "vendor": "Northfield Paper Co.",
+  "number": "NFP-2083",
+  "date": "2026-10-15",
+  "currency": "USD",
+  "subtotal": "1184.50",
+  "tax": "59.23",
+  "total": "1243.73",
+  "lines": [
+   [
+    "Toner cartridge",
+    "14",
+    "58.00",
+    "812.00"
+   ],
+   [
+    "Bubble wrap 50m",
+    "25",
+    "14.90",
+    "372.50"
+   ]
+  ]
+ },
+ "HLS-2090.pdf": {
+  "vendor": "Harbor Lane Supplies",
+  "number": "HLS-2090",
+  "date": "2026-10-22",
+  "currency": "USD",
+  "subtotal": "2226.50",
+  "tax": "111.33",
+  "total": "2337.83",
+  "lines": [
+   [
+    "Toner cartridge",
+    "38",
+    "58.00",
+    "2204.00"
+   ],
+   [
+    "Printer paper A4",
+    "5",
+    "4.50",
+    "22.50"
+   ]
+  ]
+ },
+ "QCL-2097.pdf": {
+  "vendor": "Quill & Crate Ltd.",
+  "number": "QCL-2097",
+  "date": "2026-10-29",
+  "currency": "USD",
+  "subtotal": "2431.90",
+  "tax": "121.60",
+  "total": "2553.50",
+  "lines": [
+   [
+    "Packing tape",
+    "22",
+    "2.40",
+    "52.80"
+   ],
+   [
+    "Toner cartridge",
+    "31",
+    "58.00",
+    "1798.00"
+   ],
+   [
+    "Bubble wrap 50m",
+    "39",
+    "14.90",
+    "581.10"
+   ]
+  ]
+ },
+ "NFP-2104.pdf": {
+  "vendor": "Northfield Paper Co.",
+  "number": "NFP-2104",
+  "date": "2026-11-05",
+  "currency": "USD",
+  "subtotal": "2710.15",
+  "tax": "135.51",
+  "total": "2845.66",
+  "lines": [
+   [
+    "Label roll",
+    "7",
+    "6.75",
+    "47.25"
+   ],
+   [
+    "Bubble wrap 50m",
+    "38",
+    "14.90",
+    "566.20"
+   ],
+   [
+    "Shipping box M",
+    "21",
+    "1.20",
+    "25.20"
+   ],
+   [
+    "Printer paper A4",
+    "35",
+    "4.50",
+    "157.50"
+   ],
+   [
+    "Toner cartridge",
+    "33",
+    "58.00",
+    "1914.00"
+   ]
+  ]
+ },
+ "HLS-2111.pdf": {
+  "vendor": "Harbor Lane Supplies",
+  "number": "HLS-2111",
+  "date": "2026-11-12",
+  "currency": "USD",
+  "subtotal": "1964.50",
+  "tax": "98.23",
+  "total": "2062.73",
+  "lines": [
+   [
+    "Bubble wrap 50m",
+    "6",
+    "14.90",
+    "89.40"
+   ],
+   [
+    "Packing tape",
+    "9",
+    "2.40",
+    "21.60"
+   ],
+   [
+    "Label roll",
+    "34",
+    "6.75",
+    "229.50"
+   ],
+   [
+    "Toner cartridge",
+    "28",
+    "58.00",
+    "1624.00"
+   ]
+  ]
+ },
+ "QCL-2118.pdf": {
+  "vendor": "Quill & Crate Ltd.",
+  "number": "QCL-2118",
+  "date": "2026-11-19",
+  "currency": "USD",
+  "subtotal": "208.20",
+  "tax": "10.41",
+  "total": "218.61",
+  "lines": [
+   [
+    "Label roll",
+    "28",
+    "6.75",
+    "189.00"
+   ],
+   [
+    "Shipping box M",
+    "4",
+    "1.20",
+    "4.80"
+   ],
+   [
+    "Packing tape",
+    "6",
+    "2.40",
+    "14.40"
+   ]
+  ]
+ }
+}

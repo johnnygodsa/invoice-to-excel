@@ -1,0 +1,12 @@
+vendor: Quill & Crate Ltd.
+match: ["Quill & Crate Ltd."]
+currency: USD
+date_format: "%m/%d/%Y"
+labels:
+  invoice_number: "Ref."
+  date: "Invoice date:"
+  subtotal: Subtotal
+  tax: Tax
+  total: Grand total
+table_header: Description Qty Unit price Amount
+columns: [description, quantity, unit_price, amount]

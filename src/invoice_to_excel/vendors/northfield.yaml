@@ -1,0 +1,12 @@
+vendor: Northfield Paper Co.
+match: ["Northfield Paper Co."]   # every string must appear in the PDF text
+currency: USD
+date_format: "%Y-%m-%d"
+labels:
+  invoice_number: "Invoice No:"
+  date: "Date:"
+  subtotal: Subtotal
+  tax: Tax
+  total: Total
+table_header: Description Qty Unit price Amount
+columns: [description, quantity, unit_price, amount]
